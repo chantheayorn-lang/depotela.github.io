@@ -1,0 +1,14 @@
+{
+  "name": "depot-telachetuch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ប្រព័ន្ធគ្រប់គ្រងឥន្ធនៈ ដេប៉ូតេលាចែទូច វាងក្រុង",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

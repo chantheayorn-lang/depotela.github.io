@@ -1,0 +1,12 @@
+# ទិន្នន័យអាជីវកម្ម គណនី និងបម្រុងទុក — មិនត្រូវដាក់ក្នុង Git ទេ
+data/
+*.db
+*.db-wal
+*.db-shm
+node_modules/
+.claude/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
